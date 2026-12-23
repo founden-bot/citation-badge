@@ -30,9 +30,17 @@ My work has been cited <span data-frontier="0000-0003-2925-5413" data-value="cit
 <script async src="https://frontierresearch.co/figure.js"></script>
 ```
 
-## Google Sites, Notion, Wix
+## Google Sites, Squarespace, Notion, Wix
 
-Embed this address (in Google Sites: Insert, Embed, By URL):
+In Google Sites choose Insert, Embed, then the **Embed code** tab, and paste this (Squarespace takes the same line in a Code block):
+
+```html
+<iframe src="https://frontierresearch.co/embed/record/0000-0003-2925-5413" title="Citation record" width="100%" height="130" style="border:0" loading="lazy"></iframe>
+```
+
+With four figures, set `height="210"` so nothing is cut off on a phone.
+
+Notion and Wix take the address alone:
 
 ```
 https://frontierresearch.co/embed/record/0000-0003-2925-5413
