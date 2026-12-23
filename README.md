@@ -38,7 +38,7 @@ In Google Sites choose Insert, then Embed. The window opens on **By URL**, which
 <iframe src="https://frontierresearch.co/embed/record/0000-0003-2925-5413" title="Citation record" width="100%" height="130" style="border:0" loading="lazy"></iframe>
 ```
 
-In Google Sites, draw the box about three times as wide as it is high. A phone keeps those proportions, so a flatter box is cut off there.
+In Google Sites, write `height="100%"` instead: the figure then fits itself to the box you draw. Make the box no more than four times as wide as it is high, because a phone keeps those proportions.
 
 Notion and Wix take the address alone:
 
