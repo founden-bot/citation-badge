@@ -1,0 +1,7 @@
+{%- comment -%}
+A researcher's citation figures as one line of text, kept current by itself.
+Usage: {% include citation-figure.html orcid="0000-0003-2925-5413" show="citations,h,independent" %}
+{%- endcomment -%}
+{%- assign cf_show = include.show | default: "citations,h,independent" -%}
+<a href="https://frontierresearch.co/record/{{ include.orcid }}?show={{ cf_show }}" data-frontier="{{ include.orcid }}" data-show="{{ cf_show }}">Citation record</a>
+<script async src="https://frontierresearch.co/figure.js"></script>
