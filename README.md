@@ -10,6 +10,18 @@ Your citation count and h-index on your own website, counted again every week by
 
 Replace `0000-0003-2925-5413` with your own ORCID iD in any of these. The [set-up page](https://frontierresearch.co/citation-badge?utm_source=github&utm_medium=readme) shows your figure first and writes the lines for you, and it takes a name if you have no ORCID iD.
 
+## With a map of who cites you
+
+Add `map=1` and the same figure carries a world map of the cities whose researchers cite you. Your own and your co-authors' papers are left out.
+
+[![Who cites Donna Strickland, on a map](https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg?list=all&map=1)](https://frontierresearch.co/record/0000-0003-2925-5413?list=all&map=1)
+
+```markdown
+[![Who cites my work](https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg?map=1)](https://frontierresearch.co/record/0000-0003-2925-5413?map=1)
+```
+
+To look at the map closely, see the universities in a city, or download it as an image, open it on the [citation map page](https://frontierresearch.co/citation-map?utm_source=github&utm_medium=readme). It also maps a single paper from its DOI.
+
 ## Markdown: a GitHub profile, Jekyll, Hugo, Quarto
 
 ```markdown
