@@ -32,13 +32,13 @@ My work has been cited <span data-frontier="0000-0003-2925-5413" data-value="cit
 
 ## Google Sites, Squarespace, Notion, Wix
 
-In Google Sites choose Insert, Embed, then the **Embed code** tab, and paste this (Squarespace takes the same line in a Code block):
+In Google Sites choose Insert, then Embed. The window opens on **By URL**, which takes only an address: click **Embed code** beside it, then paste this (Squarespace takes the same line in a Code block):
 
 ```html
 <iframe src="https://frontierresearch.co/embed/record/0000-0003-2925-5413" title="Citation record" width="100%" height="130" style="border:0" loading="lazy"></iframe>
 ```
 
-With four figures, set `height="210"` so nothing is cut off on a phone.
+In Google Sites, draw the box about three times as wide as it is high. A phone keeps those proportions, so a flatter box is cut off there.
 
 Notion and Wix take the address alone:
 
