@@ -1,0 +1,5 @@
+{{- /* A researcher's citation figures as one line of text, kept current by itself.
+       Usage: {{< citation-figure orcid="0000-0003-2925-5413" show="citations,h,independent" >}} */ -}}
+{{- $show := .Get "show" | default "citations,h,independent" -}}
+<a href="https://frontierresearch.co/record/{{ .Get "orcid" }}?show={{ $show }}" data-frontier="{{ .Get "orcid" }}" data-show="{{ $show }}">Citation record</a>
+<script async src="https://frontierresearch.co/figure.js"></script>
