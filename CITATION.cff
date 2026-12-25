@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "citation-badge: Live citation count, h-index and independent citing authors for a researcher's homepage"
+message: "If you use this tool, you can cite it using these metadata."
+type: software
+authors:
+  - name: "Frontier"
+    website: "https://frontierresearch.co"
+repository-code: "https://github.com/founden-bot/citation-badge"
+url: "https://frontierresearch.co/citation-badge"
+license: MIT
+version: "1.1"
+date-released: "2026-12-25"
+keywords:
+  - citations
+  - h-index
+  - openalex
+  - orcid
+  - academic-homepage
+  - github-profile-readme
+  - quarto
+  - jekyll
+  - hugo
+  - owlstown
