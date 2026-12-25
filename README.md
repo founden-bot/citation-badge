@@ -1,5 +1,7 @@
 # Citation figure for a researcher's homepage
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639261.svg)](https://doi.org/10.5281/zenodo.25639261)
+
 [中文说明](README.zh-CN.md)
 
 Your citation count and h-index on your own website, counted again every week by itself. It needs your ORCID iD and nothing else: no Google Scholar script, no GitHub Action, no proxy, no API key.
