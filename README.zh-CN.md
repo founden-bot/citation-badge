@@ -22,11 +22,23 @@
 
 第一次打开时会显示 "not counted yet"，一两分钟后即可看到数字；shields.io 自己的缓存可能再晚几分钟。
 
-## Markdown
+## Markdown（GitHub 个人主页、Owlstown、Jekyll、Hugo、Quarto）
 
 ```markdown
 [![Citation record](https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg)](https://frontierresearch.co/record/0000-0003-2925-5413)
 ```
+
+在 [Owlstown](https://www.owlstown.com) 中添加 **Markdown** 模块并粘贴上面一行即可。在 GitHub README 中，也可以用 `<picture>` 自动适配浅色与深色模式。
+
+## LaTeX 简历与 Overleaf
+
+每条记录同时提供 LaTeX 宏文件（`\cvcitations`、`\cvhindex`、`\cvindependentcitations`、`\cvcitationsdate`、`\cvcitationline`）：
+
+```
+https://frontierresearch.co/api/figure/0000-0003-2925-5413.tex
+```
+
+在 **Overleaf** 中选择 **New File -> From External URL** 添加为 `citations.tex`，在导言区写 `\input{citations}`，投递简历前点 **Refresh** 即可更新。本地 **TeX Live / MiKTeX** 可直接使用 [cvcitations](https://github.com/founden-bot/cvcitations) 宏包。年度引用卡片与年报段落见 [Your Year in Citations](https://frontierresearch.co/year-in-citations?utm_source=github&utm_medium=readme-zh)。
 
 ## HTML：用页面自己的字体显示一行文字
 
