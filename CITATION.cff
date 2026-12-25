@@ -1,4 +1,5 @@
-cff-version: 1.2.0
+cff-doi: "10.5281/zenodo.25639261"
+version: 1.2.0
 title: "citation-badge: Live citation count, h-index and independent citing authors for a researcher's homepage"
 message: "If you use this tool, you can cite it using these metadata."
 type: software
