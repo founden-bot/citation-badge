@@ -22,10 +22,21 @@ Add `map=1` and the same figure carries a world map of the cities whose research
 
 To look at the map closely, see the universities in a city, or download it as an image, open it on the [citation map page](https://frontierresearch.co/citation-map?utm_source=github&utm_medium=readme). It also maps a single paper from its DOI.
 
-## Markdown: a GitHub profile, Jekyll, Hugo, Quarto
+## Markdown: a GitHub profile, Owlstown, Jekyll, Hugo, Quarto
 
 ```markdown
 [![Citation record](https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg)](https://frontierresearch.co/record/0000-0003-2925-5413)
+```
+
+On [Owlstown](https://www.owlstown.com), add a **Markdown** block and paste that line. On a GitHub profile README, use `<picture>` to follow each reader's light or dark mode automatically:
+
+```html
+<a href="https://frontierresearch.co/record/0000-0003-2925-5413">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg?theme=dark" />
+    <img src="https://frontierresearch.co/api/figure/0000-0003-2925-5413.svg" alt="Citation record" />
+  </picture>
+</a>
 ```
 
 ## HTML: a line in your page's own type
@@ -95,6 +106,18 @@ My work has been cited {{< citation-figure 0000-0003-2925-5413 value="citations"
 ```
 
 In PDF and Word it becomes a link to the same record.
+
+## LaTeX CV and Overleaf
+
+Every figure is also served as a file of LaTeX commands (`\cvcitations`, `\cvhindex`, `\cvitenindex`, `\cvindependentcitations`, `\cvcitingcountries`, `\cvcitationsdate`, `\cvcitationline`):
+
+```
+https://frontierresearch.co/api/figure/0000-0003-2925-5413.tex
+```
+
+On **Overleaf**, add it via **New File -> From External URL** (named `citations.tex`), then `\input{citations}` in your preamble and press **Refresh** before sending your CV. With **TeX Live or MiKTeX**, the [cvcitations](https://github.com/founden-bot/cvcitations) package fetches and caches the file automatically.
+
+For an annual report paragraph and a shareable card of a single calendar year, see [Your Year in Citations](https://frontierresearch.co/year-in-citations?utm_source=github&utm_medium=readme).
 
 ## Choosing what it shows
 
